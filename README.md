@@ -1,2 +1,2 @@
-disulfiram adverse effect when drinking alcohol?
-disulfiram adverse effect when drinking alcohol?
+## Pharmacology question
+isulfiram adverse effect when drinking alcohol?
